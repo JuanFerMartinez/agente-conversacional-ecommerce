@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local secrets
+.env
+
+# Sensitive operational/customer data
+data/addresses.csv
+data/cards.csv
+data/customer_emails.csv
+data/customers.csv
+data/order_items.csv
+data/orders.csv
+data/shipments.csv
+data/tracking.csv
